@@ -1,0 +1,9 @@
+# Ignore all __pycache__ folders everywhere
+__pycache__/
+**/__pycache__/
+
+# Ignore the data folder
+data/
+
+# Ignore the models folder
+models/
